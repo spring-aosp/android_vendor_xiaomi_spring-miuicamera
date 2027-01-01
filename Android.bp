@@ -20,6 +20,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system/lib64/libcamera_algoup_jni.xiaomi.so",
             ],
             shared_libs: [
+                "libruntime_shim_miuicamera",
                 "libbinder",
                 "libcamera_client",
                 "libcamera_metadata",
@@ -59,6 +60,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system/lib64/libcamera_mianode_jni.xiaomi.so",
             ],
             shared_libs: [
+                "libruntime_shim_miuicamera",
                 "libbinder",
                 "libcamera_client",
                 "libcamera_metadata",
